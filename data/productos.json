@@ -7,7 +7,7 @@
       "foto": "img/gorra-barbas-world-tour.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "nombre": "LA LA LA MESH WHITE/PINK",
@@ -47,7 +47,7 @@
       "foto": "img/gorra-rich-life-black.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "nombre": "B Skull",
@@ -55,7 +55,7 @@
       "foto": "img/gorra-b-skull.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "nombre": "Dandy x Junior H Sad Boyz 2.0 (Y LLoro)",
@@ -71,7 +71,7 @@
       "foto": "img/gorra-clave-ali-ii.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "nombre": "Rude Awakenings Calvary Negro Y Blanco",
@@ -255,7 +255,7 @@
       "nombre": "Chucky Hats Diablo Morada ",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "oferta": true,
