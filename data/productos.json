@@ -2,28 +2,76 @@
   "whatsapp": "7491059339",
   "productos": [
     {
+      "oferta": false,
+      "foto": "img/gorra-38.webp",
+      "nombre": "Diablo 666",
+      "precio": 500,
+      "cantidad": 3
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-35.webp",
+      "nombre": "San Andreas",
+      "precio": 500,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-37.webp",
+      "nombre": "Rich or Life ",
+      "precio": 500,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-36.webp",
+      "nombre": "Bstar",
+      "precio": 500,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-32.webp",
+      "nombre": "Dandy Los Ángeles ",
+      "precio": 500,
+      "cantidad": 2
+    },
+    {
       "nombre": "Barbas Hats World Tour",
       "precio": 500,
       "foto": "img/gorra-barbas-world-tour.webp",
       "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
+      "precioOferta": "",
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-31.webp",
+      "nombre": "Barbas Hats Roja",
+      "precio": 500,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-33.webp",
+      "nombre": "Pikachu",
+      "precio": 500,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-34.webp",
+      "nombre": "Clave Ali",
+      "precio": 500,
+      "cantidad": 1
     },
     {
       "nombre": "LA LA LA MESH WHITE/PINK",
       "precio": 500,
       "foto": "img/gorra-la-la-la-mesh-white-pink.webp",
       "oferta": false,
-      "precioOferta": 500,
+      "precioOferta": 0,
       "cantidad": 1
-    },
-    {
-      "nombre": "Bigg Boss San Judas Verde",
-      "precio": 500,
-      "foto": "img/gorra-bigg-boss-san-judas-verde.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 2
     },
     {
       "nombre": "Gorras Chava Hats Diablo Y Fantasma",
@@ -42,38 +90,6 @@
       "cantidad": 1
     },
     {
-      "nombre": "Rich Life Black",
-      "precio": 500,
-      "foto": "img/gorra-rich-life-black.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
-    },
-    {
-      "nombre": "B Skull",
-      "precio": 500,
-      "foto": "img/gorra-b-skull.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
-    },
-    {
-      "nombre": "Dandy x Junior H Sad Boyz 2.0 (Y LLoro)",
-      "precio": 500,
-      "foto": "img/gorra-sad-boyz-2-0.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
-    },
-    {
-      "nombre": "Dandy X Sad Boyz II Clave Ali II",
-      "precio": 500,
-      "foto": "img/gorra-clave-ali-ii.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
-    },
-    {
       "nombre": "Rude Awakenings Calvary Negro Y Blanco",
       "precio": 500,
       "foto": "img/gorra-rude-awakenings-calvary.webp",
@@ -86,7 +102,14 @@
       "precio": 500,
       "foto": "img/gorra-31-hats-and-still.webp",
       "oferta": true,
-      "precioOferta": 450,
+      "precioOferta": 400,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-30.webp",
+      "nombre": "ed hardy Virgencita",
+      "precio": 500,
       "cantidad": 1
     },
     {
@@ -104,14 +127,6 @@
       "oferta": false,
       "precioOferta": 500,
       "cantidad": 1
-    },
-    {
-      "nombre": "AB Ny Thorned 24k",
-      "precio": 500,
-      "foto": "img/gorra-ab-ny-thorned-24k.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
     },
     {
       "nombre": "El Boo 2 Chucky Hats",
@@ -142,7 +157,7 @@
       "foto": "img/gorra.webp",
       "nombre": "Rude Morada",
       "precio": 500,
-      "precioOferta": 450,
+      "precioOferta": 400,
       "cantidad": 1
     },
     {
@@ -186,14 +201,6 @@
       "cantidad": 2
     },
     {
-      "oferta": true,
-      "foto": "img/gorra-7.webp",
-      "nombre": "Shifu Camu",
-      "precio": 500,
-      "precioOferta": 450,
-      "cantidad": 1
-    },
-    {
       "oferta": false,
       "foto": "img/gorra-8.webp",
       "nombre": "x caps scream",
@@ -206,7 +213,7 @@
       "foto": "img/gorra-9.webp",
       "nombre": "Rico Muerto R",
       "precio": 500,
-      "precioOferta": 500,
+      "precioOferta": 450,
       "cantidad": 2
     },
     {
@@ -222,7 +229,7 @@
       "foto": "img/gorra-11.webp",
       "nombre": "Skull Morada",
       "precio": 500,
-      "precioOferta": 450,
+      "precioOferta": 400,
       "cantidad": 1
     },
     {
@@ -230,7 +237,7 @@
       "foto": "img/gorra-12.webp",
       "nombre": "Shifu Valeria ",
       "precio": 500,
-      "precioOferta": 450,
+      "precioOferta": 400,
       "cantidad": 1
     },
     {
@@ -250,20 +257,20 @@
       "cantidad": 1
     },
     {
-      "oferta": false,
-      "foto": "img/gorra-15.webp",
-      "nombre": "Chucky Hats Diablo Morada ",
-      "precio": 500,
-      "precioOferta": 500,
-      "cantidad": 0
-    },
-    {
       "oferta": true,
       "foto": "img/gorra-29.webp",
       "nombre": "Goring Bross Mariposa ",
       "precio": 500,
       "precioOferta": 450,
       "cantidad": 1
+    },
+    {
+      "oferta": true,
+      "nombre": "LaLaLa",
+      "precio": 500,
+      "precioOferta": 450,
+      "cantidad": 1,
+      "foto": "img/gorra-39.webp"
     },
     {
       "oferta": false,
