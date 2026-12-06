@@ -306,10 +306,87 @@
     },
     {
       "oferta": false,
+      "foto": "img/gorra-47.webp",
+      "nombre": "Ang Neg 7 1/2",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
       "foto": "img/gorra-20.webp",
       "nombre": "New Era 7 1/2",
       "precio": 420,
       "precioOferta": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-46.webp",
+      "nombre": "Mil Neg 1/4",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-50.webp",
+      "nombre": "Dod Azu 1/8",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-45.webp",
+      "nombre": "Mets Azu 7",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-44.webp",
+      "nombre": "NY ROJ 7 1/8",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-48.webp",
+      "nombre": "SD Caf 7 1/4",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-40.webp",
+      "nombre": "LA Azul 7",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-43.webp",
+      "nombre": "LA Neg 7 1/8",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-41.webp",
+      "nombre": "P Negra 7 1/8",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-49.webp",
+      "nombre": "Dod Cre 7 1/8",
+      "precio": 420,
+      "cantidad": 1
+    },
+    {
+      "oferta": false,
+      "foto": "img/gorra-42.webp",
+      "nombre": "Sox Neg 7 1/4",
+      "precio": 420,
       "cantidad": 1
     },
     {
