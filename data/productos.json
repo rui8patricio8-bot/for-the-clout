@@ -27,7 +27,7 @@
       "foto": "img/gorra-36.webp",
       "nombre": "Bstar",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "oferta": false,
@@ -174,7 +174,7 @@
       "nombre": "Exodo rosa",
       "precio": 500,
       "precioOferta": 450,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "oferta": true,
@@ -190,7 +190,7 @@
       "nombre": "Rico muerto #1",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "oferta": false,
@@ -284,14 +284,6 @@
       "oferta": false,
       "foto": "img/gorra-18.webp",
       "nombre": "New Era 7 Cerrada #2",
-      "precio": 420,
-      "precioOferta": 420,
-      "cantidad": 1
-    },
-    {
-      "oferta": false,
-      "foto": "img/gorra-17.webp",
-      "nombre": "New Era 7 1/4 Cerrada #3",
       "precio": 420,
       "precioOferta": 420,
       "cantidad": 1
