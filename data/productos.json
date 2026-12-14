@@ -34,7 +34,7 @@
       "foto": "img/gorra-32.webp",
       "nombre": "Dandy Los Ángeles ",
       "precio": 500,
-      "cantidad": 2
+      "cantidad": 1
     },
     {
       "nombre": "Barbas Hats World Tour",
@@ -45,11 +45,12 @@
       "cantidad": 1
     },
     {
-      "oferta": false,
+      "oferta": true,
       "foto": "img/gorra-31.webp",
       "nombre": "Barbas Hats Roja",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "precioOferta": 450
     },
     {
       "oferta": false,
@@ -393,14 +394,6 @@
       "oferta": false,
       "foto": "img/gorra-22.webp",
       "nombre": "New Era Ajustable #2",
-      "precio": 400,
-      "precioOferta": 400,
-      "cantidad": 1
-    },
-    {
-      "oferta": false,
-      "nombre": "New Era Ajustable #3",
-      "foto": "img/gorra-23.webp",
       "precio": 400,
       "precioOferta": 400,
       "cantidad": 1
