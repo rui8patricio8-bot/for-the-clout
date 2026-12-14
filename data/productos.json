@@ -96,7 +96,7 @@
       "foto": "img/gorra-rude-awakenings-calvary.webp",
       "oferta": true,
       "precioOferta": 450,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "nombre": "31 Hats And Still",
@@ -104,7 +104,7 @@
       "foto": "img/gorra-31-hats-and-still.webp",
       "oferta": true,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 0
     },
     {
       "oferta": false,
