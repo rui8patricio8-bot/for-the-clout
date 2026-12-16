@@ -99,6 +99,8 @@
     return art;
   }
 
+  // El ORDEN lo manda la API del inventario (primero las bélicas, hasta abajo las New Era; las más nuevas
+  // primero en cada grupo). Aquí NO se vuelve a ordenar: se pintan en el orden en que llegan.
   function render() {
     const ofertas = PRODUCTOS.filter((p) => p.oferta && p.precioOferta > 0);
     const contOfertas = document.getElementById("ofertas");
