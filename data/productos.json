@@ -10,24 +10,10 @@
     },
     {
       "oferta": false,
-      "foto": "img/gorra-35.webp",
-      "nombre": "San Andreas",
-      "precio": 500,
-      "cantidad": 0
-    },
-    {
-      "oferta": false,
       "foto": "img/gorra-37.webp",
       "nombre": "Rich or Life ",
       "precio": 500,
       "cantidad": 1
-    },
-    {
-      "oferta": false,
-      "foto": "img/gorra-36.webp",
-      "nombre": "Bstar",
-      "precio": 500,
-      "cantidad": 0
     },
     {
       "oferta": false,
@@ -91,22 +77,6 @@
       "cantidad": 1
     },
     {
-      "nombre": "Rude Awakenings Calvary Negro Y Blanco",
-      "precio": 500,
-      "foto": "img/gorra-rude-awakenings-calvary.webp",
-      "oferta": true,
-      "precioOferta": 450,
-      "cantidad": 0
-    },
-    {
-      "nombre": "31 Hats And Still",
-      "precio": 500,
-      "foto": "img/gorra-31-hats-and-still.webp",
-      "oferta": true,
-      "precioOferta": 400,
-      "cantidad": 0
-    },
-    {
       "oferta": false,
       "foto": "img/gorra-30.webp",
       "nombre": "ed hardy Virgencita",
@@ -120,14 +90,6 @@
       "oferta": false,
       "precioOferta": 500,
       "cantidad": 1
-    },
-    {
-      "nombre": "Ultima Cena",
-      "precio": 500,
-      "foto": "img/gorra-ultima-cena.webp",
-      "oferta": false,
-      "precioOferta": 500,
-      "cantidad": 0
     },
     {
       "nombre": "El Boo 2 Chucky Hats",
@@ -171,27 +133,11 @@
     },
     {
       "oferta": true,
-      "foto": "img/gorra-3.webp",
-      "nombre": "Exodo rosa",
-      "precio": 500,
-      "precioOferta": 450,
-      "cantidad": 0
-    },
-    {
-      "oferta": true,
       "foto": "img/gorra-4.webp",
       "nombre": "31 hats camu",
       "precio": 500,
       "precioOferta": 400,
       "cantidad": 1
-    },
-    {
-      "oferta": false,
-      "foto": "img/gorra-5.webp",
-      "nombre": "Rico muerto #1",
-      "precio": 500,
-      "precioOferta": 500,
-      "cantidad": 0
     },
     {
       "oferta": false,
@@ -374,13 +320,6 @@
       "nombre": "Dod Cre 7 1/8",
       "precio": 420,
       "cantidad": 1
-    },
-    {
-      "oferta": false,
-      "foto": "img/gorra-42.webp",
-      "nombre": "Sox Neg 7 1/4",
-      "precio": 420,
-      "cantidad": 0
     },
     {
       "oferta": false,
