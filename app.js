@@ -1,5 +1,12 @@
-/* Lógica del catálogo. Para cambiar gorras usa el panel /admin, no este archivo. */
+/*
+ * Lógica del catálogo.
+ * Las gorras (nombre, precio, oferta, foto y piezas) vienen del INVENTARIO: es la única fuente de verdad.
+ * data/productos.json (panel /admin) da el número de WhatsApp, y sus gorras solo se usan de respaldo
+ * si la API del inventario falla, tarda o responde sin gorras.
+ */
 (function () {
+  const API_INVENTARIO = "https://gorras-inventario-alpha.vercel.app/api/catalogo";
+  const ESPERA_API_MS = 6000;
   const formatoMXN = new Intl.NumberFormat("es-MX", {
     style: "currency",
     currency: "MXN",
@@ -33,7 +40,7 @@
     img.alt = "Gorra " + p.nombre;
     img.loading = "lazy";
     img.decoding = "async";
-    img.width = 800;
+    img.width = 597;
     img.height = 800;
     fig.appendChild(img);
     if (enOferta) {
@@ -166,12 +173,25 @@
 
   document.getElementById("compartir").addEventListener("click", compartir);
 
-  fetch("data/productos.json", { cache: "no-cache" })
+  /** Gorras del inventario; null si la API falla, tarda más de ESPERA_API_MS o no trae gorras. */
+  function leerInventario() {
+    const control = typeof AbortController === "function" ? new AbortController() : null;
+    const reloj = control ? setTimeout(() => control.abort(), ESPERA_API_MS) : null;
+    return fetch(API_INVENTARIO, control ? { signal: control.signal } : {})
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => (d && Array.isArray(d.productos) && d.productos.length > 0 ? d.productos : null))
+      .catch(() => null)
+      .finally(() => { if (reloj) clearTimeout(reloj); });
+  }
+
+  const json = fetch("data/productos.json", { cache: "no-cache" })
     .then((r) => r.json())
-    .then((datos) => {
-      numeroLimpio = String(datos.whatsapp).replace(/\D/g, "").slice(-10);
-      PRODUCTOS = datos.productos || [];
-      render();
-      pie();
-    });
+    .catch(() => ({}));
+
+  Promise.all([json, leerInventario()]).then(([datos, inventario]) => {
+    numeroLimpio = String(datos.whatsapp || "").replace(/\D/g, "").slice(-10);
+    PRODUCTOS = inventario || datos.productos || [];
+    render();
+    pie();
+  });
 })();

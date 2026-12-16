@@ -2,15 +2,24 @@
 
 Catálogo web para vender gorras por WhatsApp. Es HTML, CSS y JavaScript puros: no necesita servidor, base de datos ni instalar nada.
 
+## De dónde salen las gorras
+
+Las gorras salen del **inventario** (`https://gorras-inventario-alpha.vercel.app/api/catalogo`), que es la única fuente de verdad: nombre de venta, precio, oferta, foto y piezas disponibles. Para cambiar una gorra, cámbiala en el inventario; el catálogo se actualiza en menos de un minuto.
+
+- `data/productos.json` (panel `/admin`) sigue dando el **número de WhatsApp**.
+- Sus gorras solo se usan de **respaldo** si la API del inventario falla, tarda más de 6 segundos o no trae gorras.
+- La dirección de la API está en `API_INVENTARIO`, al inicio de `app.js`.
+
 ## Archivos
 
 ```
 for-the-clout/
 ├── index.html      ← estructura de la página (no hace falta tocarla)
 ├── styles.css      ← diseño y colores de la marca
-├── app.js          ← lógica: tarjetas, botón Pedir, compartir
-├── productos.js    ← ★ TUS GORRAS: nombres, precios, fotos, ofertas, existencias y número de WhatsApp
-└── img/            ← fotos de las gorras y logo.png
+├── app.js          ← lógica: lee las gorras del inventario, tarjetas, botón Pedir, compartir
+├── data/productos.json ← número de WhatsApp y gorras de respaldo (se edita en /admin)
+├── admin/          ← panel de edición (Decap CMS)
+└── img/            ← fotos de respaldo y logo.png
 ```
 
 ---
