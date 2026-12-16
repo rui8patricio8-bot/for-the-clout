@@ -161,7 +161,6 @@ img { max-width: 100%; display: block; }
   height: 100%;
   object-fit: cover;
 }
-.agotada .foto img { filter: grayscale(1) brightness(0.55); }
 
 .badge {
   position: absolute;
@@ -214,12 +213,6 @@ img { max-width: 100%; display: block; }
   color: var(--texto-suave);
   font-size: 0.9rem;
   letter-spacing: 0.06em;
-}
-.stock-agotado {
-  color: #e05a5a;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
 }
 .info .btn-pedir { margin-top: auto; }
 

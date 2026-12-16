@@ -75,14 +75,14 @@ Todo está en **`productos.js`**. Ábrelo con cualquier editor de texto (Bloc de
   foto: "img/gorra-nube-dorada.webp",
   oferta: true,                   // true = en oferta, false = sin oferta
   precioOferta: 420,              // precio con descuento
-  cantidad: 5                     // 0 = "Agotado"
+  cantidad: 5                     // 0 = agotada: no se muestra
 },
 ```
 
 - **Cambiar precio:** modifica `precio` (sin `$` ni comas).
 - **Poner en oferta:** `oferta: true` y escribe `precioOferta`. Aparecerá en la sección *Ofertas* con el precio anterior tachado.
 - **Quitar la oferta:** `oferta: false`.
-- **Existencias:** cambia `cantidad`. Con `0` se muestra **Agotado** y el botón se desactiva.
+- **Existencias:** cambia `cantidad`. Con `0` la gorra **no se muestra** en el catálogo; vuelve a salir cuando tenga piezas.
 - **Agregar una gorra:** copia un bloque `{ ... },` completo, pégalo dentro de los corchetes `[ ]` y cambia los datos.
 - **Quitar una gorra:** borra su bloque `{ ... },` completo.
 

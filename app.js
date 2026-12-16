@@ -3,6 +3,7 @@
  * Las gorras (nombre, precio, oferta, foto y piezas) vienen del INVENTARIO: es la única fuente de verdad.
  * data/productos.json (panel /admin) da el número de WhatsApp, y sus gorras solo se usan de respaldo
  * si la API del inventario falla, tarda o responde sin gorras.
+ * Las gorras agotadas (cantidad 0) no se muestran: la API ya no las manda y del respaldo se filtran aquí.
  */
 (function () {
   const API_INVENTARIO = "https://gorras-inventario-alpha.vercel.app/api/catalogo";
@@ -26,12 +27,16 @@
     return p.oferta && p.precioOferta > 0 ? p.precioOferta : p.precio;
   }
 
+  /** Solo gorras con piezas: las agotadas no salen en el catálogo. */
+  function conPiezas(lista) {
+    return (Array.isArray(lista) ? lista : []).filter((p) => p && Number(p.cantidad) > 0);
+  }
+
   function crearTarjeta(p) {
-    const agotado = !(Number(p.cantidad) > 0);
     const enOferta = p.oferta && p.precioOferta > 0;
 
     const art = document.createElement("article");
-    art.className = "tarjeta" + (agotado ? " agotada" : "");
+    art.className = "tarjeta";
 
     const fig = document.createElement("div");
     fig.className = "foto";
@@ -74,30 +79,21 @@
     info.appendChild(precios);
 
     const stock = document.createElement("p");
-    stock.className = "stock" + (agotado ? " stock-agotado" : "");
-    stock.textContent = agotado ? "Agotado" : "Disponibles: " + p.cantidad;
+    stock.className = "stock";
+    stock.textContent = "Disponibles: " + p.cantidad;
     info.appendChild(stock);
 
     const mensaje =
       "Hola, quiero más información sobre la gorra " + p.nombre +
       " con precio de " + precio(precioFinal(p));
 
-    if (agotado) {
-      const btn = document.createElement("button");
-      btn.className = "btn btn-pedir";
-      btn.type = "button";
-      btn.disabled = true;
-      btn.textContent = "Agotado";
-      info.appendChild(btn);
-    } else {
-      const a = document.createElement("a");
-      a.className = "btn btn-pedir";
-      a.href = enlaceWhatsApp(mensaje);
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.textContent = "Pedir";
-      info.appendChild(a);
-    }
+    const a = document.createElement("a");
+    a.className = "btn btn-pedir";
+    a.href = enlaceWhatsApp(mensaje);
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Pedir";
+    info.appendChild(a);
 
     art.appendChild(info);
     return art;
@@ -179,7 +175,10 @@
     const reloj = control ? setTimeout(() => control.abort(), ESPERA_API_MS) : null;
     return fetch(API_INVENTARIO, control ? { signal: control.signal } : {})
       .then((r) => (r.ok ? r.json() : null))
-      .then((d) => (d && Array.isArray(d.productos) && d.productos.length > 0 ? d.productos : null))
+      .then((d) => {
+        const lista = d ? conPiezas(d.productos) : [];
+        return lista.length > 0 ? lista : null;
+      })
       .catch(() => null)
       .finally(() => { if (reloj) clearTimeout(reloj); });
   }
@@ -190,7 +189,7 @@
 
   Promise.all([json, leerInventario()]).then(([datos, inventario]) => {
     numeroLimpio = String(datos.whatsapp || "").replace(/\D/g, "").slice(-10);
-    PRODUCTOS = inventario || datos.productos || [];
+    PRODUCTOS = inventario || conPiezas(datos.productos);
     render();
     pie();
   });
