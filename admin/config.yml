@@ -28,6 +28,14 @@ collections:
               - label: "Modelo"
                 name: nombre
                 widget: string
+              - label: "Sección"
+                name: seccion
+                widget: select
+                default: belicas
+                options:
+                  - { label: "Bélicas", value: belicas }
+                  - { label: "New Era cerradas", value: new-era-cerradas }
+                  - { label: "New Era ajustables", value: new-era-ajustables }
               - label: "Precio normal (MXN)"
                 name: precio
                 widget: number

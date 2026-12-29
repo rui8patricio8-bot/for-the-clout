@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <header class="encabezado">
@@ -26,6 +26,14 @@
     </button>
   </header>
 
+  <nav class="barra" id="barra" aria-label="Secciones del catálogo" hidden>
+    <div class="barra-lista">
+      <a class="barra-enlace" href="#belicas" hidden>Bélicas <span class="barra-conteo"></span></a>
+      <a class="barra-enlace" href="#new-era-cerradas" hidden>New Era cerradas <span class="barra-conteo"></span></a>
+      <a class="barra-enlace" href="#new-era-ajustables" hidden>New Era ajustables <span class="barra-conteo"></span></a>
+    </div>
+  </nav>
+
   <main>
     <section class="seccion seccion-ofertas" id="seccion-ofertas" hidden>
       <div class="separador" aria-hidden="true"></div>
@@ -33,10 +41,22 @@
       <div class="grid" id="ofertas"></div>
     </section>
 
-    <section class="seccion">
+    <section class="seccion" id="belicas" aria-labelledby="titulo-belicas" hidden>
       <div class="separador" aria-hidden="true"></div>
-      <h2 class="titulo">Catálogo</h2>
-      <div class="grid" id="catalogo"></div>
+      <h2 class="titulo" id="titulo-belicas">Bélicas</h2>
+      <div class="grid"></div>
+    </section>
+
+    <section class="seccion" id="new-era-cerradas" aria-labelledby="titulo-new-era-cerradas" hidden>
+      <div class="separador" aria-hidden="true"></div>
+      <h2 class="titulo" id="titulo-new-era-cerradas">New Era cerradas</h2>
+      <div class="grid"></div>
+    </section>
+
+    <section class="seccion" id="new-era-ajustables" aria-labelledby="titulo-new-era-ajustables" hidden>
+      <div class="separador" aria-hidden="true"></div>
+      <h2 class="titulo" id="titulo-new-era-ajustables">New Era ajustables</h2>
+      <div class="grid"></div>
     </section>
   </main>
 
@@ -49,6 +69,6 @@
 
   <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

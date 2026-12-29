@@ -10,6 +10,15 @@ Las gorras salen del **inventario** (`https://gorras-inventario-alpha.vercel.app
 - Sus gorras solo se usan de **respaldo** si la API del inventario falla, tarda más de 6 segundos o no trae gorras.
 - La dirección de la API está en `API_INVENTARIO`, al inicio de `app.js`.
 
+### Secciones
+
+El catálogo se divide en **Bélicas**, **New Era cerradas** y **New Era ajustables**. La sección la manda el inventario (campo `seccion`), según el tipo de la gorra y si es ajustable. Las gorras de respaldo la traen en `productos.json` y se elige en `/admin`.
+
+- La barra de arriba baja a cada sección y dice cuántos modelos tiene. Una sección sin gorras no se muestra.
+- Una gorra sin sección, o con una que no existe, sale en Bélicas.
+- Si cambias `app.js` o `styles.css` junto con `index.html`, sube el número de `?v=` en `index.html` para que los celulares no usen la versión guardada.
+- Los nombres internos (`belicas`, `new-era-cerradas`, `new-era-ajustables`) deben ser iguales en `app.js`, `index.html`, `admin/config.yml` y la API.
+
 ## Archivos
 
 ```

@@ -6,21 +6,24 @@
       "foto": "img/gorra-38.webp",
       "nombre": "Diablo 666",
       "precio": 500,
-      "cantidad": 3
+      "cantidad": 3,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-37.webp",
       "nombre": "Rich or Life ",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-32.webp",
       "nombre": "Dandy Los Ángeles ",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "Barbas Hats World Tour",
@@ -28,7 +31,8 @@
       "foto": "img/gorra-barbas-world-tour.webp",
       "oferta": false,
       "precioOferta": "",
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -36,21 +40,24 @@
       "nombre": "Barbas Hats Roja",
       "precio": 500,
       "cantidad": 1,
-      "precioOferta": 450
+      "precioOferta": 450,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-33.webp",
       "nombre": "Pikachu",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-34.webp",
       "nombre": "Clave Ali",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "LA LA LA MESH WHITE/PINK",
@@ -58,7 +65,8 @@
       "foto": "img/gorra-la-la-la-mesh-white-pink.webp",
       "oferta": false,
       "precioOferta": 0,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "Gorras Chava Hats Diablo Y Fantasma",
@@ -66,7 +74,8 @@
       "foto": "img/gorra-chava-hats-diablo-y-fantasma.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "All Star",
@@ -74,14 +83,16 @@
       "foto": "img/gorra-all-star.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-30.webp",
       "nombre": "ed hardy Virgencita",
       "precio": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "ThirtyOne - Universo Mago",
@@ -89,7 +100,8 @@
       "foto": "img/gorra-universo-mago.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "El Boo 2 Chucky Hats",
@@ -97,7 +109,8 @@
       "foto": "img/gorra-el-boo-2-chucky-hats.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "Jc Hats x Dandy Hats",
@@ -105,7 +118,8 @@
       "foto": "img/gorra-jc-hats-x-dandy-hats.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "nombre": "Canelo WBC BLK",
@@ -113,7 +127,8 @@
       "foto": "img/gorra-canelo-wbc-blk.webp",
       "oferta": false,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -121,7 +136,8 @@
       "nombre": "Rude Morada",
       "precio": 500,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -129,7 +145,8 @@
       "nombre": "31 hats school",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -137,7 +154,8 @@
       "nombre": "31 hats camu",
       "precio": 500,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -145,7 +163,8 @@
       "nombre": "Rich or Dead",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 2
+      "cantidad": 2,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -153,7 +172,8 @@
       "nombre": "x caps scream",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -161,7 +181,8 @@
       "nombre": "Rico Muerto R",
       "precio": 500,
       "precioOferta": 450,
-      "cantidad": 2
+      "cantidad": 2,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -169,7 +190,8 @@
       "nombre": "Barbas Recors",
       "precio": 500,
       "precioOferta": 450,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -177,7 +199,8 @@
       "nombre": "Skull Morada",
       "precio": 500,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -185,7 +208,8 @@
       "nombre": "Shifu Valeria ",
       "precio": 500,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -193,7 +217,8 @@
       "nombre": "Gallo Fino #1",
       "precio": 500,
       "precioOferta": 450,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -201,7 +226,8 @@
       "nombre": "San Judas Dorada",
       "precio": 500,
       "precioOferta": 500,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -209,7 +235,8 @@
       "nombre": "Goring Bross Mariposa ",
       "precio": 500,
       "precioOferta": 450,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "belicas"
     },
     {
       "oferta": true,
@@ -217,7 +244,8 @@
       "precio": 500,
       "precioOferta": 450,
       "cantidad": 1,
-      "foto": "img/gorra-39.webp"
+      "foto": "img/gorra-39.webp",
+      "seccion": "belicas"
     },
     {
       "oferta": false,
@@ -225,7 +253,8 @@
       "nombre": "New Era 7 Cerrada #1",
       "precio": 420,
       "precioOferta": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
@@ -233,7 +262,8 @@
       "nombre": "New Era 7 Cerrada #2",
       "precio": 420,
       "precioOferta": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
@@ -241,14 +271,16 @@
       "nombre": "New Era 7 1/4 #4",
       "precio": 420,
       "precioOferta": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-47.webp",
       "nombre": "Ang Neg 7 1/2",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
@@ -256,70 +288,80 @@
       "nombre": "New Era 7 1/2",
       "precio": 420,
       "precioOferta": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-46.webp",
       "nombre": "Mil Neg 1/4",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-50.webp",
       "nombre": "Dod Azu 1/8",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-45.webp",
       "nombre": "Mets Azu 7",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-44.webp",
       "nombre": "NY ROJ 7 1/8",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-48.webp",
       "nombre": "SD Caf 7 1/4",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-40.webp",
       "nombre": "LA Azul 7",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-43.webp",
       "nombre": "LA Neg 7 1/2",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-41.webp",
       "nombre": "P Negra 7 1/8",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
       "foto": "img/gorra-49.webp",
       "nombre": "Dod Cre 7 1/8",
       "precio": 420,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-cerradas"
     },
     {
       "oferta": false,
@@ -327,7 +369,8 @@
       "nombre": "New era Ajustable #1",
       "precio": 400,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -335,7 +378,8 @@
       "nombre": "New Era Ajustable #2",
       "precio": 400,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -343,7 +387,8 @@
       "foto": "img/gorra-24.webp",
       "precio": 400,
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -351,7 +396,8 @@
       "precio": 400,
       "foto": "img/gorra-25.webp",
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -359,7 +405,8 @@
       "precio": 400,
       "foto": "img/gorra-26.webp",
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -367,7 +414,8 @@
       "precio": 400,
       "foto": "img/gorra-27.webp",
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     },
     {
       "oferta": false,
@@ -375,7 +423,8 @@
       "precio": 400,
       "foto": "img/gorra-28.webp",
       "precioOferta": 400,
-      "cantidad": 1
+      "cantidad": 1,
+      "seccion": "new-era-ajustables"
     }
   ]
 }

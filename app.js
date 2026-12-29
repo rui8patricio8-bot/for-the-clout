@@ -8,6 +8,8 @@
 (function () {
   const API_INVENTARIO = "https://gorras-inventario-alpha.vercel.app/api/catalogo";
   const ESPERA_API_MS = 6000;
+  // Mismos valores que manda la API en "seccion" y que los id de las secciones en index.html.
+  const SECCIONES = ["belicas", "new-era-cerradas", "new-era-ajustables"];
   const formatoMXN = new Intl.NumberFormat("es-MX", {
     style: "currency",
     currency: "MXN",
@@ -99,18 +101,38 @@
     return art;
   }
 
-  // El ORDEN lo manda la API del inventario (primero las bélicas, hasta abajo las New Era; las más nuevas
-  // primero en cada grupo). Aquí NO se vuelve a ordenar: se pintan en el orden en que llegan.
+  /** Sin sección o con una desconocida va a Bélicas: ninguna gorra se queda sin mostrar. */
+  function seccionDe(p) {
+    return SECCIONES.includes(p.seccion) ? p.seccion : "belicas";
+  }
+
+  // El ORDEN lo manda la API del inventario (las más nuevas primero en cada sección).
+  // Aquí solo se reparten por sección: NO se vuelve a ordenar.
   function render() {
     const ofertas = PRODUCTOS.filter((p) => p.oferta && p.precioOferta > 0);
     const contOfertas = document.getElementById("ofertas");
-    const contCatalogo = document.getElementById("catalogo");
 
     if (ofertas.length) {
       document.getElementById("seccion-ofertas").hidden = false;
       ofertas.forEach((p) => contOfertas.appendChild(crearTarjeta(p)));
     }
-    PRODUCTOS.forEach((p) => contCatalogo.appendChild(crearTarjeta(p)));
+
+    SECCIONES.forEach((id) => {
+      const gorras = PRODUCTOS.filter((p) => seccionDe(p) === id);
+      if (!gorras.length) return; // la sección vacía y su botón se quedan ocultos
+      const seccion = document.getElementById(id);
+      const grid = seccion.querySelector(".grid");
+      gorras.forEach((p) => grid.appendChild(crearTarjeta(p)));
+      seccion.hidden = false;
+      const enlace = document.querySelector('.barra-enlace[href="#' + id + '"]');
+      enlace.querySelector(".barra-conteo").textContent = gorras.length;
+      enlace.hidden = false;
+      document.getElementById("barra").hidden = false;
+    });
+
+    // Las gorras llegan después de abrir la página: si el enlace traía #seccion, se baja hasta ella ahora.
+    const destino = SECCIONES.includes(location.hash.slice(1)) && document.getElementById(location.hash.slice(1));
+    if (destino && !destino.hidden) destino.scrollIntoView();
   }
 
   // ---- Aviso flotante ----
